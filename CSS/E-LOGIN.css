@@ -1,0 +1,97 @@
+/* ESTILOS PARA EL CONTENEDOR PADRE (fondo-login) */
+
+.fondo-login {
+    width: 100vw;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    background-image: url(IMAGENES-ALL/fondo.jpg);
+}
+
+.logo {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 30vw;
+  border-radius: 40px;
+}
+
+/* ESTILOS PARA EL CONTENEDOR PRINCIPAL  */
+ .justificado {
+    text-align: justify;
+  }
+
+  .centrada {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.container {
+    max-width: 900px;
+    background: #f8f9fd5b;
+    background: linear-gradient(0deg, rgba(255, 255, 255, 0.412) 0%, rgba(255, 255, 255, 0.804) 100%);
+    border-radius: 40px;
+    padding: 25px 35px;
+    box-shadow: rgba(133, 189, 215, 0.8784313725) 0px 30px 30px -20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out;
+}
+
+.container:hover {
+    transform: scale(1.1);
+    background-color: #2980b9;
+}
+
+
+@media (max-width: 575.98px) {
+    .container {
+        max-width: 340px;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .container {
+        max-width: 340px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .container {
+        max-width: 400px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .container {
+        max-width: 450px;
+    }
+}
+
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+    .container {
+        max-width: 450px;
+    }
+}
+
+@media (min-width: 1400px) {
+    .container {
+        max-width: 750px;
+    }
+}
+
+
+.heading {
+    text-align: center;
+    font-weight: 1000;
+    font-size: 20px;
+    color: rgb(58, 111, 125);
+}
+
+
+
